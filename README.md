@@ -9,6 +9,14 @@ Alles läuft **lokal im Browser**: kein Server, kein Konto, keine Übertragung v
 
 ![Quelle wählen](docs/screenshots/01-quelle.png)
 
+## Für Lehrkräfte
+
+**Handreichung für Lehrkräfte und Fachschaft:** Überblick, Schnellstart, Bedienung, Einsatz im Unterricht, Export, Fehlerbehebung, Checklisten und Hinweise für die Schul-IT.
+
+- [Handreichung als gestaltetes PDF](docs/anleitung-lehrkraefte-design.pdf) (zum Lesen und Ausdrucken)
+- [Handreichung als Markdown](docs/anleitung-lehrkraefte.md) (zum Weiterbearbeiten)
+- [Anleitung in der App](https://tjrschmidbauer.github.io/Messblick/anleitung.html) für Schüler, auch offline
+
 
 
 ## Lizenz
