@@ -7,6 +7,8 @@ Eine Webanwendung für Lehrkräfte und Schüler: Ein analoges Zeigerinstrument (
 
 Alles läuft **lokal im Browser**: kein Server, kein Konto, keine Übertragung von Video oder Messwerten, keine Schriften oder Skripte von fremden Servern.
 
+**Anleitung:** Die Schritt-für-Schritt-Anleitung mit Bildern aus der App steht in [anleitung.html](anleitung.html) (in der App über den Knopf „Anleitung“, auch offline) und ist unten im Abschnitt [Anleitung](#anleitung) beschrieben.
+
 ![Quelle wählen](docs/screenshots/01-quelle.png)
 
 
