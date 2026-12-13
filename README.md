@@ -42,6 +42,8 @@ die Zusammenfassung und die Hinweise zu Bausteinen anderer Urheber stehen in [`N
 - Tests: `tests/e2e-ui.mjs` prüft die neuen Elemente; die anderen E2E-Tests halten eingeklappte Bereiche über `tests/helpers.mjs` offen. Mit echten Geräten und Screenreadern nicht geprüft.
 
 ## Anleitung
+Für Lehrkräfte und die Fachschaft gibt es eine Handreichung mit Überblick, Schnellstart, Bedienung, Einsatz im Unterricht, Export, Fehlerbehebung und Checklisten: [`docs/anleitung-lehrkraefte.md`](docs/anleitung-lehrkraefte.md), als gestaltetes PDF [`docs/anleitung-lehrkraefte-design.pdf`](docs/anleitung-lehrkraefte-design.pdf) (Quelle und Build-Skript in `docs/design/`, Aufruf `python3 docs/design/build-design-pdf.py`).
+
 Eine Schritt-für-Schritt-Anleitung mit Bildern aus der App steht in der App selbst (Knopf „Anleitung“ oben rechts, Datei `anleitung.html`) und funktioniert auch offline. Sie führt von der Demo über Kalibrierung, Messen und Auswertung bis zu Versuchsvorlagen und Protokoll und enthält eine Hilfe bei typischen Problemen. Die Bilder erzeugt `tests/guide-screenshots.mjs` aus der laufenden App; die Tabelle der Versuchsvorlagen kommt direkt aus dem Code.
 
 ## Funktionen

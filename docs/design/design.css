@@ -1,0 +1,103 @@
+/* Messblick-Layout für die Lehrerhandreichung: Tafelwerk mit Reitern, Marke schmidbauer.io.
+   Farben aus DESIGN.md: Creme #FBF4EC, Kohle #2E2A28, Apricot #F6B48F, Apricot hell #FAD2B8, Pfirsich #FDE3D0,
+   Sand #F1E1CF, Link #A0502C, Linie #E0D2C4. Ziegelrot nur beim Punkt der Wortmarke. Flach, keine Schatten, keine Verläufe.
+   Schriften: Space Grotesk (Überschriften), Atkinson Hyperlegible (Text), JetBrains Mono (Zahlen, Code, Tasten). */
+:root{--creme:#FBF4EC;--kohle:#2E2A28;--apricot:#F6B48F;--apricot-l:#FAD2B8;--pfirsich:#FDE3D0;--sand:#F1E1CF;--ziegel:#E8836B;--link:#A0502C;--line:#E0D2C4;--line-s:#8A7F78;--muted:#5A5350}
+@page{size:A4;margin:22mm 18mm 22mm 18mm;
+  @bottom-left{content:"Messblick · Handreichung für Lehrkräfte";font:500 8pt "Space Grotesk";color:#5A5350}
+  @bottom-right{content:counter(page);font:500 8pt "JetBrains Mono";color:#5A5350}}
+@page cover{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+@page opener{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}
+html{font:10.5pt/1.55 "Atkinson",system-ui,sans-serif;color:var(--kohle);-webkit-print-color-adjust:exact}
+body{margin:0;background:#fff}
+h1,h2,h3,h4{font-family:"Space Grotesk",sans-serif;font-weight:700;line-height:1.2;color:var(--kohle);break-after:avoid}
+a{color:var(--link);text-decoration:none}
+code,kbd{font:8.8pt "JetBrains Mono",monospace;background:var(--pfirsich);padding:0 3px;border-radius:4px}
+
+/* Titelseite: Apricot-Schale mit Reitern, darunter Creme wie die App */
+.cover{page:cover;break-after:page;height:297mm;background:var(--creme);position:relative;display:flex;flex-direction:column}
+.c-shell{background:var(--apricot);border-bottom:1px solid var(--kohle);padding:14mm 22mm 0;height:52mm;position:relative}
+.c-mark{font:700 26pt "Space Grotesk";letter-spacing:-.04em;display:flex;align-items:baseline;gap:0}
+.c-mark .dot{color:var(--ziegel)}
+.c-mark .nm{font:700 20pt "Space Grotesk";letter-spacing:-.01em;margin-left:10px;padding-left:10px;border-left:2px solid var(--kohle)}
+.c-tabs{position:absolute;left:22mm;bottom:0;display:flex;gap:3mm}
+.c-tabs span{font:700 9.5pt "Atkinson";padding:2.4mm 5mm;background:var(--apricot-l);border-radius:3mm 3mm 0 0;color:var(--kohle)}
+.c-tabs span b{font:400 8.5pt "JetBrains Mono";margin-right:6px}
+.c-tabs span.act{background:var(--kohle);color:var(--creme);padding-top:3.6mm}
+.c-body{padding:30mm 22mm 0}
+.c-kicker{font:700 11pt "Space Grotesk";letter-spacing:.14em;text-transform:uppercase;color:var(--link)}
+.cover h1{font-size:56pt;line-height:1.02;margin:6mm 0 8mm;letter-spacing:-.02em;hyphens:manual}
+.c-sub{font-size:14.5pt;line-height:1.4;max-width:135mm;margin:0}
+.c-cards{display:flex;gap:6mm;margin-top:16mm}
+.c-card{width:58mm;background:#fff;border:1.5px solid var(--line);border-radius:5mm;padding:4mm 5mm}
+.c-card .cn{font:700 10pt "Space Grotesk"}
+.c-card .cv{font:600 30pt/1.15 "JetBrains Mono";letter-spacing:-.02em;color:var(--kohle)}
+.c-card .cv small{font:400 11pt "JetBrains Mono";margin-left:3px}
+.c-card .ok{font-size:8.5pt;color:#2f6b3c}
+.c-card.k1{background:#fbeeea;border-color:#c4472d}.c-card.k1 .cn{color:#c4472d}
+.c-card.k2{background:#eaf1f5;border-color:#2e6f8e}.c-card.k2 .cn{color:#2e6f8e}
+.c-note{font-size:8pt;color:var(--muted);margin-top:2.5mm}
+.c-meta{position:absolute;left:22mm;bottom:34mm;display:flex;gap:14mm;font-size:10pt}
+.c-meta b{display:block;font:700 8pt "Space Grotesk";letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.c-bar{position:absolute;left:0;right:0;bottom:0;height:16mm;display:flex}
+.c-bar i{flex:1}
+
+/* Inhalt */
+.front{break-after:page}
+.toch{font-size:26pt;margin:0 0 8mm}
+.toc{list-style:none;margin:0;padding:0}
+.toc li{border-top:1px solid var(--line)}
+.toc a{display:flex;gap:12px;padding:5px 0;color:var(--kohle);align-items:baseline}
+.toc .tk{width:26mm;flex:none;font:700 8.5pt "Space Grotesk";letter-spacing:.06em;text-transform:uppercase;color:var(--link)}
+.toc .tt{font:500 11pt "Space Grotesk"}
+.toc .tp{margin-left:auto;font:400 9pt "JetBrains Mono";color:var(--muted)}
+.legend{margin-top:8mm;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:8.5pt;color:var(--muted);border-top:1px solid var(--line);padding-top:6px}
+.legend i{display:inline-block;width:4px;height:11px;margin-right:5px;vertical-align:-1px;background:var(--kohle)}
+.legend i.b-hin{background:var(--apricot)}
+
+/* Kapitelauftakt: Kohle wie der aktive Reiter, Ziffer in Apricot */
+.opener{page:opener;break-before:page;break-after:page;height:297mm;padding:30mm 22mm;background:var(--kohle);color:var(--creme);position:relative}
+.opener .o-top{font:700 11pt "Space Grotesk";letter-spacing:.14em;text-transform:uppercase;color:var(--apricot)}
+.opener .o-num{position:absolute;right:16mm;top:14mm;font:600 140pt/1 "JetBrains Mono";color:var(--apricot);letter-spacing:-.06em}
+.opener h2{margin:70mm 0 6mm;font:700 36pt/1.08 "Space Grotesk";color:var(--creme);letter-spacing:-.015em;max-width:150mm}
+.opener .o-lede{font-size:14pt;line-height:1.45;max-width:130mm;color:var(--apricot-l);margin:0 0 14mm}
+.o-subs{list-style:none;margin:0;padding:0;max-width:140mm;columns:2;column-gap:10mm;font-size:10pt}
+.o-subs li{padding:3px 0 3px 12px;border-left:2px solid var(--apricot);margin-bottom:5px;break-inside:avoid;color:var(--creme)}
+.opener.anh{background:var(--apricot);color:var(--kohle)}
+.opener.anh h2,.opener.anh .o-lede,.opener.anh .o-subs li{color:var(--kohle)}
+.opener.anh .o-num{color:var(--kohle)}
+.opener.anh .o-top{color:var(--kohle)}
+.opener.anh .o-subs li{border-left-color:var(--kohle)}
+
+/* Fließtext */
+.chapter h3{font-size:15pt;margin:9mm 0 3mm;padding-bottom:2mm;border-bottom:2px solid var(--kohle)}
+.chapter h4{font-size:11.5pt;margin:6mm 0 2mm;color:var(--link)}
+.chapter p{margin:0 0 3mm;orphans:3;widows:3}
+.chapter ul,.chapter ol{margin:0 0 3mm;padding-left:6mm}
+.chapter li{margin-bottom:1.2mm}
+.chapter ol>li::marker{font:600 9.5pt "JetBrains Mono";color:var(--link)}
+.chapter hr{border:0;border-top:1px solid var(--line);margin:6mm 0}
+.chapter strong{font-weight:700}
+/* Tabellen: Pfirsich-Kopf wie die Tabellenköpfe der App */
+.tw{margin:3mm 0 5mm;break-inside:auto}
+table{width:100%;border-collapse:collapse;font-size:8.8pt;line-height:1.4}
+th{font:700 8pt "Space Grotesk";text-transform:uppercase;letter-spacing:.06em;text-align:left;background:var(--pfirsich);color:var(--kohle);padding:5px 7px;border-bottom:1.5px solid var(--kohle)}
+td{padding:5px 7px;border-bottom:1px solid var(--line);vertical-align:top}
+td code{font-size:8pt;white-space:nowrap}
+tr{break-inside:avoid}
+tbody tr:nth-child(even) td{background:#fdf9f3}
+/* Kästen: Balken und Zeichen statt Füllung */
+aside.merke,p.merke-p{border-left:4px solid var(--kohle);background:var(--sand);padding:2.5mm 4mm 2.5mm 5mm;margin:4mm 0;border-radius:0 3mm 3mm 0}
+aside.merke p:last-child{margin-bottom:0}
+aside.hinweis{padding:1mm 0 1mm 8mm;margin:4mm 0;position:relative;color:#3a3532}
+aside.hinweis::before{content:"☞";position:absolute;left:0;top:1mm;font-size:14pt;color:var(--link);line-height:1.1}
+aside.hinweis p:last-child{margin-bottom:0}
+p.fehler-p{border-top:1px solid var(--kohle);padding-top:2mm;margin-top:4mm}
+/* Abbildungen: Panel mit 16-px-Rundung */
+figure{margin:5mm 0;break-inside:avoid;text-align:center}
+figure img{max-width:100%;max-height:105mm;border:1.5px solid var(--line);border-radius:4mm}
+figcaption{font:500 8.5pt "Space Grotesk";color:var(--muted);margin-top:2mm}
+/* Checkliste */
+li input[type=checkbox]{width:3.2mm;height:3.2mm;margin-right:2mm}
+.back{break-before:page;font-size:9pt;color:var(--muted);padding-top:20mm;border-top:3px solid var(--apricot);margin-top:20mm}
